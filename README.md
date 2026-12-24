@@ -1,5 +1,7 @@
 # Skowron Compliance
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mattskowron-dev-skowron-compliance-aaa6b997/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mattskowron-dev-skowron-compliance-aaa6b997)
+
 Compliance checks for agents before they onboard, pay, or transact.
 
 OFAC sanctions screening. LEI / legal entity verification. EU VAT / VIES. EU AI Act applicability. Company regulatory preflight.
